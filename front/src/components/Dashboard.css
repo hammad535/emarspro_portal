@@ -1,0 +1,23 @@
+.dashboard-container {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.nav-btn {
+    background-color: #dce3f2;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.announcement-banner {
+    background-color: #e9f2ff;
+    border-left: 5px solid #0d6efd;
+    padding: 16px;
+    border-radius: 6px;
+    font-size: 16px;
+}
